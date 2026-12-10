@@ -31,7 +31,6 @@ B.E. in Computer Science and Engineering, Thapar Institute of Engineering and Te
 
 | Project | What it is | Highlights |
 |---|---|---|
-| **[FurryFlix](https://github.com/Akaur54/FlurryFlix)** · [live](https://akaur54.github.io/FlurryFlix/) | Dog-care magazine with full-text search, a breed explorer and bookmarks<br/><sub>React · TypeScript · Vite · Vitest</sub> | Mobile LCP **3.05 s → 1.87 s**, Lighthouse accessibility **78 → 100**, **0** npm vulnerabilities (was 115), **64 tests** at 98% coverage |
 | **[Smart Irrigation System](https://github.com/Akaur54/SMART-IRRIGATION-SYSTEM-USING-IoT-AND-MACHINE-LEARNING-)** | Arduino sensors and an ML model decide when to water crops, with a live dashboard<br/><sub>Arduino · Python · Flask · Next.js · PostgreSQL</sub> | Random Forest at **93% accuracy** on 13 features, an estimated **25%** water saving, **96 tests**, CI with automated code review |
 | **[Insurance Fraud Detection](https://github.com/Akaur54/Fraud-Detection-in-Insurance-Claim)** | Classifies insurance claims as genuine or fraudulent, served through a REST API<br/><sub>Python · scikit-learn · Flask · pytest</sub> | ROC-AUC **0.64 → 0.82**, a leak-free pipeline comparing 6 models, **55 tests** at 93% coverage |
 
